@@ -9,3 +9,6 @@ A script comes with a script manifest that provides data for the script itself. 
 
 This is data is then followed by the class declaration and the class itself will always contain its own sort of main method named loop().
 You may fill loop with whatever logic you wish for your script to execute and scripts will execute in the order they are loaded up, so once one scripts loop finishes it will begin the next loop.
+
+
+![Code Example of a basic script](https://i.imgur.com/QFwuKFB.png)
