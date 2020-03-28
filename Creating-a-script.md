@@ -1,5 +1,3 @@
-This page is likely to change dramatically in the future, but the scripts themselves should remain universally compatible regardless of the manner of creation.
-
 A script comes with a script manifest that provides data for the script itself. This data will be visible on the script selector page. 
 
 
