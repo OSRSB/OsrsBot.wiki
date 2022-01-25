@@ -1,3 +1,6 @@
+Note: The GUI displayed here is no longer in use, but functionally exists in RSB in the script selector tab in the current GUI.
+The following remains informative and true.
+
 A script comes with a script manifest that provides data for the script itself. This data will be visible on the script selector page. 
 
 
