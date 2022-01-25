@@ -3,4 +3,4 @@ This means instead of having a separate environment for testing where you may wi
 This is generally unadvised unless you're needing specific unsupported functionality in the bot or correcting a debilitating bug.
 
 For virtually every other use case check out 
-###[First Script Set Up](https://github.com/OSRSB/script-template#readme) 
+### [First Script Set Up](https://github.com/OSRSB/script-template#readme) 
